@@ -1,0 +1,31 @@
+{
+  "fields": {
+    "Nama Lengkap": {
+      "excel_column": "Nama",
+      "type": "text"
+    },
+    "NIM": {
+      "excel_column": "NIM",
+      "type": "text"
+    },
+    "Kelas": {
+      "excel_column": "Kelas",
+      "type": "text"
+    },
+    "Apakah aplikasi mudah digunakan?": {
+      "type": "random_choice",
+      "choices": [
+        "Setuju",
+        "Tidak Setuju"
+      ]
+    },
+    "Tingkat Kepuasan": {
+      "type": "weighted_choice",
+      "choices": {
+        "Sangat Puas": 40,
+        "Puas": 50,
+        "Kurang Puas": 10
+      }
+    }
+  }
+}
